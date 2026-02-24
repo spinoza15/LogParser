@@ -1,0 +1,4 @@
+Line Number,Timestamp,Level,Message
+3,2026-02-23 08:10:33,ERROR,Database connection timeout
+6,2026-02-23 08:25:06,ERROR,Failed to send email notification
+9,2026-02-23 08:40:39,ERROR,Memory allocation failed on worker-3

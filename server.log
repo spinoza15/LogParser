@@ -1,0 +1,10 @@
+2026-02-23 08:00:01 INFO  Server started successfully
+2026-02-23 08:05:12 INFO  User login: admin
+2026-02-23 08:10:33 ERROR Database connection timeout
+2026-02-23 08:15:44 INFO  Scheduled backup started
+2026-02-23 08:20:55 WARNING Disk usage at 85%
+2026-02-23 08:25:06 ERROR Failed to send email notification
+2026-02-23 08:30:17 INFO  User logout: admin
+2026-02-23 08:35:28 INFO  Cache cleared
+2026-02-23 08:40:39 ERROR Memory allocation failed on worker-3
+2026-02-23 08:45:50 INFO  Health check passed
